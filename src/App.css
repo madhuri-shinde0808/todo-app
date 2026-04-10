@@ -1,0 +1,39 @@
+/* Center the whole app */
+body {
+  background-color: #f8f9fa;
+  font-family: Arial, sans-serif;
+}
+
+/* Title styling */
+h1 {
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+/* Input spacing */
+input.form-control {
+  height: 45px;
+  font-size: 16px;
+}
+
+/* Buttons */
+.btn {
+  height: 45px;
+  font-size: 16px;
+}
+
+/* Todo row styling */
+.row.mb-3 {
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+/* Align text nicely */
+.text-start {
+  font-size: 16px;
+}
+
+/* Responsive spacing */
+.container {
+  max-width: 800px;
+}
